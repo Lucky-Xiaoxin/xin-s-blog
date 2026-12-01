@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@shikijs/themes": "^4.4.3",
+    "@shikijs/themes": "^4.6.0",
     "fontkit": "^2.0.4",
     "subset-font": "^2.9.0",
     "typescript": "^5.9.3"
